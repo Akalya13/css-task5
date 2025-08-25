@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Action button</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: #f4f4f4;
+      }
+      .action-button {
+        background-color: rgb(226, 43, 119);
+        color: white;
+        padding: 30px 60px;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: transform 0.3s, background 0.3s;
+      }
+
+      .action-button:hover {
+        transform: scale(1.1);
+        background-color: darkblue;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="action-button">CLICK ME</button>
+  </body>
+</html>
